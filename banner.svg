@@ -1,0 +1,69 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="55%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0D1117" />
+    </linearGradient>
+
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 85) rotate(35) scale(340 200)">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 245) rotate(-25) scale(360 210)">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="120" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#gridPattern)" />
+
+  <!-- Subtle Glows -->
+  <rect width="1200" height="320" rx="16" fill="url(#cyanGlow)" />
+  <rect width="1200" height="320" rx="16" fill="url(#purpleGlow)" />
+
+  <!-- Outer Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="15" stroke="#21262D" stroke-width="1.5" />
+
+  <!-- Subtle Geometric / Code Graphic on Right -->
+  <g opacity="0.85">
+    <rect x="835" y="64" width="275" height="192" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+    <circle cx="858" cy="86" r="5" fill="#FF5F56" fill-opacity="0.75" />
+    <circle cx="876" cy="86" r="5" fill="#FFBD2E" fill-opacity="0.75" />
+    <circle cx="894" cy="86" r="5" fill="#27C93F" fill-opacity="0.75" />
+    <line x1="835" y1="104" x2="1110" y2="104" stroke="#21262D" stroke-width="1" />
+
+    <text x="856" y="132" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">const developer = {</text>
+    <text x="874" y="156" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">name: <tspan fill="#F0F6FC">"Riya"</tspan>,</text>
+    <text x="874" y="180" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">focus: <tspan fill="#A78BFA">"Full-Stack &amp; AI"</tspan>,</text>
+    <text x="874" y="204" fill="#67E8F9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">craft: <tspan fill="#F0F6FC">"Real-World Apps"</tspan></text>
+    <text x="856" y="228" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">};</text>
+  </g>
+
+  <!-- Left Typography -->
+  <rect x="90" y="96" width="56" height="4" rx="2" fill="url(#accentLine)" />
+
+  <text x="90" y="155" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="4">
+    RIYA
+  </text>
+
+  <text x="90" y="196" fill="#67E8F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="2.5">
+    FULL-STACK DEVELOPER  <tspan fill="#A78BFA">|</tspan>  AI/ML
+  </text>
+
+  <text x="90" y="232" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" letter-spacing="1.2">
+    Building  •  Learning  •  Innovating
+  </text>
+</svg>
