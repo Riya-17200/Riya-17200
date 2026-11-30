@@ -5,8 +5,9 @@
 <br />
 
 <div align="center">
-  <h3>Hi, I'm Riya — Full-Stack Developer, AI/ML Enthusiast &amp; Hackathon Winner</h3>
+  <h3>Hello &amp; Welcome! I'm Riya — Full-Stack Developer, AI/ML Enthusiast &amp; Hackathon Winner</h3>
   <p><em>"Building technology that solves real problems, one project at a time."</em></p>
+  <p>Thanks for stopping by my GitHub! Feel free to explore my repositories below.</p>
 </div>
 
 ---
